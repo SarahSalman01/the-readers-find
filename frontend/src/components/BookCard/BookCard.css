@@ -1,0 +1,31 @@
+.book-card {
+  width: 220px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;  
+}
+
+.book-card:hover {
+  transform: translateX(2px) translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.book-card img {
+  width: 155px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.book-card h3 {
+  margin: 12px 0 6px;
+  font-size: 18px;
+}
+
+.book-card p {
+  margin: 4px 0;
+  font-size: 14px;
+}
